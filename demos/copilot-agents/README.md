@@ -38,10 +38,10 @@ Severity describes impact; Priority sets response order. Reassess the default wh
 - P2: important, meaningful impact with a workaround; default for Medium
 - P3: routine, minor impact with an easy workaround; default for Low
 
-Use P0 only when immediate, broad impact makes the normal severity default too slow.
+Use P0 for a critical, widespread outage or active data loss when the normal severity default is too slow.
 
 ### How to triage in 60 seconds
 1. Identify who is affected and what is blocked or at risk.
 2. Set Severity, then use its default Priority (High→P1, Medium→P2, Low→P3).
-3. Escalate to P0 for a critical, widespread incident; note why.
+3. Escalate to P0 for a critical, widespread outage or active data loss; note why.
 4. Record the owner and next action; revisit priority if impact changes.
